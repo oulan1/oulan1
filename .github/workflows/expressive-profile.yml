@@ -18,6 +18,24 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: metawka/expressive-profile@v1
-        with:
-          token: ${{ secrets.PROFILE_TOKEN || github.token }}
+      - name: Render
+        shell: bash
+        env:
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+        run: |
+          git clone --depth 1 --branch v1 https://github.com/metawka/expressive-profile.git "$RUNNER_TEMP/expressive-profile"
+          node "$RUNNER_TEMP/expressive-profile/action/render.mjs"
+          rm -f assets/credit-dark.svg assets/credit-light.svg
+          node -e '
+            const fs = require("fs");
+            const s = fs.readFileSync("README.md", "utf8");
+            const out = s.replace(/\n*<a href="https:\/\/metawka\.github\.io\/expressive-profile\/[^"]*">[\s\S]*?<\/a>\s*/g, "\n\n");
+            fs.writeFileSync("README.md", out);
+          '
+      - name: Commit
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A assets README.md .profile
+          git diff --cached --quiet || (git commit -m "Updated profile" && git push)

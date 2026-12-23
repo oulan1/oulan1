@@ -44,11 +44,11 @@
       },
       {
         "icon": "monitoring",
-        "label": "Не стою на месте"
+        "label": "I don't stand still"
       },
       {
         "icon": "school",
-        "label": "Студент"
+        "label": "Student"
       }
     ]
   },
@@ -127,15 +127,15 @@
         "text": "#FreeInternet."
       },
       "oulan": {
-        "text": "Сайт-портфолио.\nНикак не могу доделать.",
+        "text": "Сайт-портфолио",
         "icon": "trophy"
       },
       "ouMusic": {
-        "text": "🎃 Активно развивающийся сервис музыки.\nБез рекламы. Большой функционал."
+        "text": "Активно развивающийся сервис музыки.\nБез рекламы. Большой функционал."
       },
       "ouGPT": {
         "icon": "psychology",
-        "text": "ouGPT V1 на основе опенроутера."
+        "text": "ouGPT V1 на основе бесплатных моделей из OpenRouter."
       },
       "Fragment": {
         "icon": "sports_esports",
