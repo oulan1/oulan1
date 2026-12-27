@@ -1,13 +1,13 @@
 {
- "key": "757c5a1e",
+ "key": "dc83d1d",
  "stars": 5,
- "contributions": 777,
- "repos": 33,
+ "contributions": 793,
+ "repos": 34,
  "followers": 1,
  "languages": [
   [
    "HTML",
-   905952
+   906654
   ],
   [
    "JavaScript",
@@ -18,20 +18,20 @@
    603184
   ],
   [
+   "Rust",
+   328055
+  ],
+  [
+   "CSS",
+   212470
+  ],
+  [
    "Python",
    209035
   ],
   [
-   "CSS",
-   205515
-  ],
-  [
-   "Lua",
-   155678
-  ],
-  [
-   "Java",
-   43481
+   "TypeScript",
+   199121
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 16,
     "day": 27,
     "today": true
    },
@@ -124,7 +124,7 @@
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 5,
   "longest": 17
  },
  "pins": [
@@ -164,6 +164,15 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ouClip",
+   "url": "https://github.com/oulan1/ouClip",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
