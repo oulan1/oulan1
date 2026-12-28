@@ -1,17 +1,21 @@
 {
- "key": "dde3287f",
+ "key": "b6966a0c",
  "stars": 5,
- "contributions": 783,
- "repos": 34,
+ "contributions": 804,
+ "repos": 35,
  "followers": 1,
  "languages": [
   [
    "HTML",
-   906654
+   906952
   ],
   [
    "JavaScript",
-   860952
+   864164
+  ],
+  [
+   "TypeScript",
+   619283
   ],
   [
    "C#",
@@ -23,15 +27,11 @@
   ],
   [
    "CSS",
-   212470
+   247426
   ],
   [
    "Python",
    209035
-  ],
-  [
-   "TypeScript",
-   199121
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 21,
     "day": 28,
     "today": true
    },
@@ -128,7 +128,7 @@
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 17
  },
  "pins": [
@@ -168,6 +168,15 @@
    "fork": false,
    "stars": 1,
    "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "ouWave",
+   "url": "https://github.com/oulan1/ouWave",
+   "text": "Нативная «Моя волна», 10-полосный эквалайзер, оптимизация ОЗУ и русификатор для SoundCloud (Manifest V3)",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   },
   {
