@@ -1,7 +1,7 @@
 {
- "key": "dc83d1d",
+ "key": "dde3287f",
  "stars": 5,
- "contributions": 793,
+ "contributions": 783,
  "repos": 34,
  "followers": 1,
  "languages": [
@@ -113,9 +113,13 @@
    {
     "c": 16,
     "day": 27,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 28,
     "today": true
    },
-   null,
    null,
    null,
    null,
