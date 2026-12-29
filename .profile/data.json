@@ -1,10 +1,14 @@
 {
- "key": "69733b14",
+ "key": "44fd5ac0",
  "stars": 5,
- "contributions": 835,
+ "contributions": 847,
  "repos": 35,
  "followers": 1,
  "languages": [
+  [
+   "TypeScript",
+   945125
+  ],
   [
    "HTML",
    906952
@@ -12,10 +16,6 @@
   [
    "JavaScript",
    864164
-  ],
-  [
-   "TypeScript",
-   841866
   ],
   [
    "C#",
@@ -27,7 +27,7 @@
   ],
   [
    "CSS",
-   260239
+   261968
   ],
   [
    "Python",
@@ -121,7 +121,7 @@
     "today": false
    },
    {
-    "c": 30,
+    "c": 42,
     "day": 29,
     "today": true
    },
