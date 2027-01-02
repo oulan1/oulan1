@@ -1,7 +1,7 @@
 {
- "key": "784f17dc",
+ "key": "3b33b01c",
  "stars": 5,
- "contributions": 871,
+ "contributions": 877,
  "repos": 36,
  "followers": 1,
  "languages": [
@@ -22,16 +22,16 @@
    629817
   ],
   [
+   "Kotlin",
+   441317
+  ],
+  [
    "CSS",
    329453
   ],
   [
    "Rust",
    328055
-  ],
-  [
-   "Python",
-   224081
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 11,
+    "c": 17,
     "day": 2,
     "today": true
    }
